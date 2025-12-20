@@ -9,7 +9,7 @@ endif()
 find_package(ament_cmake REQUIRED)
 
 INSTALL(
-  DIRECTORY launch rviz urdf meshes
+  DIRECTORY launch rviz urdf meshes world
   DESTINATION share/${PROJECT_NAME}
 )
 

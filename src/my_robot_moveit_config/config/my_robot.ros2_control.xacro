@@ -5,8 +5,9 @@
 
         <ros2_control name="${name}" type="system">
             <hardware>
+            <plugin>gz_ros2_control/GazeboSimSystem</plugin>
             <!-- <xacro:if value="${'$(arg ros2_control_hardware_type)' == 'mock_components'}"> -->
-                <plugin>mock_components/GenericSystem</plugin>
+                <!-- <plugin>mock_components/GenericSystem</plugin> -->
             <!-- </xacro:if> -->
 
             <!-- <xacro:if value="${'$(arg ros2_control_hardware_type)' == 'isaac'}"> -->
@@ -54,7 +55,7 @@
         <joint name="gripper_left_finger_joint">
             <command_interface name="position"/>
             <state_interface name="position">
-              <param name="initial_value">0.0</param>
+              <param name="initial_value">0.038</param>
             </state_interface>
         </joint>
 
